@@ -20,7 +20,7 @@ money.
   new 120-bar high with 30m momentum of at least +30 bps (skipped when the
   price is already more than 2% above SMA120). Until 120 bars of history
   exist, a stricter 60-bar fallback covers the window's first two hours.
-- Exits: a volatility-scaled trailing stop (at least 120 bps below the peak
+- Exits: a volatility-scaled trailing stop (at least 150 bps below the peak
   value since entry, tightened once unrealised profit passes +150 bps), a
   hard stop at −70 bps, and a trend-break exit when the close falls more
   than 30 bps below EMA120.
