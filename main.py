@@ -9,8 +9,10 @@ the 4 bps fee, 2 bps slippage and pool impact of a round trip.
 
 Strategy, in one paragraph: long only, one position at a time, near-full
 size. Enter on a dip inside an uptrend, or on a breakout to a new 120-bar
-high with momentum. Leave on a volatility-scaled trailing stop, a hard
-stop, or a trend break. A 12% equity drawdown guard flattens and halts.
+high with momentum. Leave on a volatility-scaled trailing stop (150 bps
+floor, wide enough to ride a grind-up in one round trip instead of being
+whipsawed out of it), a hard stop, or a trend break. A 12% equity
+drawdown guard flattens and halts.
 If no trade has filled by late in the window, a small insurance buy keeps
 the entry inside the race guardrails. Everything is deterministic: no
 clock, no environment, no files, no randomness.
@@ -42,7 +44,7 @@ DIP_BELOW_SMA_BPS = 40.0
 DIP_WORTH_RET30_BPS = -70.0
 DIP_WORTH_BELOW_BPS = 50.0
 BREAKOUT_RET30_BPS = 30.0
-TRAIL_MIN_BPS = 120.0
+TRAIL_MIN_BPS = 150.0
 TRAIL_K = 3.0
 TRAIL_TIGHTEN_AT_BPS = 150.0
 TRAIL_TIGHTEN_FACTOR = 0.6
